@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:EmojiCounter}",
+            "name": "Debug EmojiCounter",
+            "target": "EmojiCounter",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug EmojiCounter"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:EmojiCounter}",
+            "name": "Release EmojiCounter",
+            "target": "EmojiCounter",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release EmojiCounter"
+        }
+    ]
+}
