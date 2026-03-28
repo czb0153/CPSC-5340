@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Favorites}",
+            "name": "Debug FavoritesApp",
+            "target": "FavoritesApp",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug FavoritesApp"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Favorites}",
+            "name": "Release FavoritesApp",
+            "target": "FavoritesApp",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release FavoritesApp"
+        }
+    ]
+}
