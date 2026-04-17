@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		03C567C92F91C57300D4B24B /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 03C567C82F91C57300D4B24B /* FirebaseAuth */; };
+		03C567CB2F91C57300D4B24B /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 03C567CA2F91C57300D4B24B /* FirebaseCore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		03C567B92F91C50500D4B24B /* firebase_form.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = firebase_form.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				03C567CB2F91C57300D4B24B /* FirebaseCore in Frameworks */,
+				03C567C92F91C57300D4B24B /* FirebaseAuth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +72,8 @@
 			);
 			name = firebase_form;
 			packageProductDependencies = (
+				03C567C82F91C57300D4B24B /* FirebaseAuth */,
+				03C567CA2F91C57300D4B24B /* FirebaseCore */,
 			);
 			productName = firebase_form;
 			productReference = 03C567B92F91C50500D4B24B /* firebase_form.app */;
@@ -94,6 +103,9 @@
 			);
 			mainGroup = 03C567B02F91C50500D4B24B;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				03C567C72F91C57200D4B24B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 03C567BA2F91C50500D4B24B /* Products */;
 			projectDirPath = "";
@@ -270,7 +282,8 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -312,7 +325,8 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -345,6 +359,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		03C567C72F91C57200D4B24B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.12.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		03C567C82F91C57300D4B24B /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03C567C72F91C57200D4B24B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		03C567CA2F91C57300D4B24B /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03C567C72F91C57200D4B24B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 03C567B12F91C50500D4B24B /* Project object */;
 }

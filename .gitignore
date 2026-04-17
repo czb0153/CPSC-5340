@@ -1,0 +1,12 @@
+.D_Store
+xcuserdata/
+*.xcworkspace/xcuserdata
+DerivedData/
+.build/
+Pods/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.moved-aside
+EOF
